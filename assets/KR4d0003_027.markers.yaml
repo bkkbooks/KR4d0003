@@ -968,6 +968,7 @@ markers:
   - {type: line-break, offset: 3422, content: '', id: KR4d0003_WYG_027-12a05}
   - {type: punctuation, offset: 3423, content: (, id: KR4d0003_krp_027-bkkpn1}
   - {type: substitution, offset: 3423, original: 隠, replacement: 隱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20614}}
+  - {type: voice, offset: 3423, length: 3, name: note, id: n1}
   - {type: punctuation, offset: 3425, content: /, id: KR4d0003_krp_027-bkkpn2}
   - {type: punctuation, offset: 3426, content: ), id: KR4d0003_krp_027-bkkpn3}
   - {type: substitution, offset: 3431, original: 巻, replacement: 卷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20024}}
@@ -1094,6 +1095,7 @@ markers:
   - {type: substitution, offset: 3795, original: 寘, replacement: 置, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17598}}
   - {type: punctuation, offset: 3803, content: (, id: KR4d0003_krp_027-bkkpn4}
   - {type: substitution, offset: 3803, original: 隠, replacement: 隱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20614}}
+  - {type: voice, offset: 3803, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 3804, content: /, id: KR4d0003_krp_027-bkkpn5}
   - {type: punctuation, offset: 3805, content: ), id: KR4d0003_krp_027-bkkpn6}
   - {type: 'kr:newline', offset: 3817, content: '
@@ -1134,6 +1136,7 @@ markers:
   - {type: substitution, offset: 3932, original: 巻, replacement: 卷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20024}}
   - {type: punctuation, offset: 3934, content: (, id: KR4d0003_krp_027-bkkpn7}
   - {type: substitution, offset: 3934, original: 隠, replacement: 隱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20614}}
+  - {type: voice, offset: 3934, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 3935, content: /, id: KR4d0003_krp_027-bkkpn8}
   - {type: punctuation, offset: 3936, content: ), id: KR4d0003_krp_027-bkkpn9}
   - {type: substitution, offset: 3938, original: 巻, replacement: 卷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20024}}
@@ -1656,6 +1659,7 @@ markers:
   - {type: line-break, offset: 5812, content: '', id: KR4d0003_WYG_027-19b08}
   - {type: punctuation, offset: 5815, content: (, id: KR4d0003_krp_027-bkkpn10}
   - {type: substitution, offset: 5815, original: 隠, replacement: 隱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20614}}
+  - {type: voice, offset: 5815, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 5816, content: /, id: KR4d0003_krp_027-bkkpn11}
   - {type: punctuation, offset: 5817, content: ), id: KR4d0003_krp_027-bkkpn12}
   - {type: substitution, offset: 5817, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20757}}
@@ -2002,4 +2006,4 @@ markers:
 
       ', id: KR4d0003_krp_027-bkkkrnewl413}
   back: []
-hash: sha256:74bbe4968499a83c86c2009cabde1fb6c3cd336d969d1d662648562c97a5334c
+hash: sha256:691695779832f576c3f90fb6a2589f9b3ed2d71252556dc61cc9564190d78351
